@@ -1,7 +1,7 @@
 import java.util.ArrayList;
 import java.util.Collections;
 
-public class Q44_Relative_Sort_Array {
+public class Q45_Relative_Sort_Array {
   public static int[] relativeSortArray(int[] arr1, int[] arr2) {
         int n = arr1.length;
         int m = arr2.length;
